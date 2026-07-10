@@ -219,6 +219,69 @@ export const awards = [
 ];
 
 export const certifications = [
+  { year: '2026', title: 'Associate Data Scientist Certification (AITF)', org: 'Digital Talent Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/associate-data-scientist.pdf",
+      },
+    ]
+   },
+  { year: '2026', title: 'Operasionalisasi LLM (AITF)', org: 'Digital Talent Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/operasionalisasi-llm.pdf",
+      },
+    ]
+   },
+  { year: '2026', title: 'Rekayasa Aplikasi LLM Terapan (AITF)', org: 'Digital Talent Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/rekayasa-aplikasi-llm-terapan.pdf",
+      },
+    ]
+   },
+  { year: '2026', title: 'LLM: Dari Teori Hingga Kode (AITF)', org: 'Digital Talent Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/llm-dari-teori-hingga-kode.pdf",
+      },
+    ]
+   },
+  { year: '2026', title: 'Fundamental of Microsoft Fabric dan Azure (AITF)', org: 'Digital Talent Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/microsoft-fabric-azure.pdf",
+      },
+    ]
+   },
+  { year: '2026', title: 'Mastery in Deep Learning', org: 'Digital Talent Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/mastery-deep-learning.pdf",
+      },
+    ]
+   },
+  { year: '2026', title: 'Intermediate Deep Learning', org: 'Digital Talent Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/intermediate-deep-learning.pdf",
+      },
+    ]
+   },
+  { year: '2026', title: 'Fundamental of Deep Learning', org: 'Digital Talent Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/fundamental-deep-learning.pdf",
+      },
+    ]
+   },
+  { year: '2026', title: 'Fundamental Programming dan Intermediate Data Science', org: 'Fresh Graduate Academy — Digital Talent Scholarship 2026, Komdigi',
+    attachments:[
+      {
+        href : "/media/certificates/dts/fundamental-programming-intermediate-data-science.pdf",
+      },
+    ]
+   },
   { year: '2025', 
     title: 'Uji Kemahiran Bahasa Indonesia (Score 695 — Sangat Unggul)', 
     org: 'Kemendikdasmen',
