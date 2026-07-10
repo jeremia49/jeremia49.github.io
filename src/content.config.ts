@@ -1,6 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
-
+  
 // ---------------------------------------------------------------
 //  PROJECTS collection  — portfolio entries
 //  Files live in:  src/content/projects/*.md
