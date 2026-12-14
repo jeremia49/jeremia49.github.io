@@ -18,7 +18,7 @@ export const site = {
 };
 
 export const about = {
-  summary: `Passionate Computer Science graduate from Universitas Negeri Medan with a GPA of 3.92, specializing in web, mobile application, and game development. Experienced in delivering scalable technology solutions in education and cooperative sectors, and seeking opportunities to create positive real-world impact through technology. Currently pursuing a Master’s degree in Computer Science at Universitas Gadjah Mada, where I have also served two semesters as a laboratory teaching assistant.`,
+  summary: `Computer Science Master’s student at Universitas Gadjah Mada specializing in web, mobile, and game development and applied AI/LLM engineering. Graduate of the Artificial Intelligence Talent Factory (AITF) 2026 and TensorFlow-certified developer, with published research on deep learning for road condition classification and traffic congestion detection, and on physics-guided surrogate models for wave energy converters. Experienced in building technology solutions for the education and cooperative sectors, and in teaching Algorithms & Data Structures and Databases practicums as a laboratory teaching assistant. Seeking opportunities to create positive real-world impact through technology.`,
 };
 
 export const workExperience = [
