@@ -1,0 +1,37 @@
+---
+type Attachment = {
+  label?: string;
+  href: string;
+  type?: 'jpg' | 'pdf' | 'url';
+};
+
+interface Props {
+  attachments?: Attachment[];
+  label: string;
+}
+
+const { attachments = [], label } = Astro.props;
+
+const getAttachmentType = (href: string): NonNullable<Attachment['type']> => {
+  const cleanHref = href.split(/[?#]/)[0].toLowerCase();
+  if (/\.(jpe?g)$/.test(cleanHref)) return 'jpg';
+  if (/\.pdf$/.test(cleanHref)) return 'pdf';
+  return 'url';
+};
+
+const defaultLabels = { jpg: 'JPG', pdf: 'PDF', url: 'URL' };
+
+const links = attachments.map((attachment) => {
+  const type = attachment.type ?? getAttachmentType(attachment.href);
+  return { href: attachment.href, type, label: attachment.label ?? defaultLabels[type] };
+});
+---
+{links.length > 0 && (
+  <div class="attachment-links" aria-label={`Attachments for ${label}`}>
+    {links.map((link) => (
+      <a class={`attachment-link attachment-${link.type}`} href={link.href} target="_blank" rel="noopener noreferrer">
+        {link.label} ↗
+      </a>
+    ))}
+  </div>
+)}

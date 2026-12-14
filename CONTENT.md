@@ -133,11 +133,11 @@ Read the [published paper](https://doi.org/10.24014/ijaidm.v8i1.31866).
 ## D. Update your CV / About page
 
 All CV data is in **`src/data/site.ts`** as plain arrays. Edit the relevant
-section — `about`, `employment`, `education`, `publications`, `skills`,
+section — `about`, `workExperience`, `education`, `publications`, `skills`,
 `awards`, `certifications` — and your contact details in `site`.
 The home page and About page update automatically.
 
-`employment`, `awards`, and `certifications` entries accept an optional
+`workExperience`, `awards`, and `certifications` entries accept an optional
 `attachments` list (proof documents, photos, credential URLs). Put the files in
 `public/media/<experience|awards|certificates>/<topic>/` and reference them as
 `/media/...`:

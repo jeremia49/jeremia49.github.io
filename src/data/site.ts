@@ -21,7 +21,7 @@ export const about = {
   summary: `Passionate Computer Science graduate from Universitas Negeri Medan with a GPA of 3.92, specializing in web, mobile application, and game development. Experienced in delivering scalable technology solutions in education and cooperative sectors, and seeking opportunities to create positive real-world impact through technology. Currently pursuing a Master’s degree in Computer Science at Universitas Gadjah Mada, where I have also served two semesters as a laboratory teaching assistant.`,
 };
 
-export const employment = [
+export const workExperience = [
   {
     role: 'Laboratory Teaching Assistant',
     org: 'Basic Computer Laboratory, Department of Computer Science and Electronics, FMIPA Universitas Gadjah Mada',
@@ -151,6 +151,16 @@ export const skills = [
 ];
 
 export const awards = [
+  {
+    year: '2026',
+    title: 'Graduate, Artificial Intelligence Talent Factory (AITF) 2026 (Final Score 92.29)',
+    org: 'BPSDM Komdigi × Universitas Gadjah Mada, Batch 1 — 732 JP; use case: AI-Based Issue Monitoring & Daily Brief System',
+    attachments:[
+      {
+        href : "/media/awards/aitf/aitf-2026-certificate.pdf",
+      },
+    ]
+  },
   {
     year: '2025',
     title: 'Beasiswa Unggulan Magister Scholarship Awardee',
