@@ -137,6 +137,18 @@ section — `about`, `employment`, `education`, `publications`, `skills`,
 `awards`, `certifications` — and your contact details in `site`.
 The home page and About page update automatically.
 
+`employment`, `awards`, and `certifications` entries accept an optional
+`attachments` list (proof documents, photos, credential URLs). Put the files in
+`public/media/<experience|awards|certificates>/<topic>/` and reference them as
+`/media/...`:
+
+```ts
+attachments: [
+  { label: 'Assignment Letter', href: '/media/experience/ugm-lab-assistant/assignment-letter-2025-2026-even.pdf' },
+  { href: '/media/experience/ugm-lab-assistant/documentation-1.jpg' }, // label defaults to JPG/PDF/URL
+],
+```
+
 ---
 
 ## E. Hide something temporarily

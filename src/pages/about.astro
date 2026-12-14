@@ -11,10 +11,7 @@ type Attachment = {
   type?: 'jpg' | 'pdf' | 'url';
 };
 
-type CredentialItem = {
-  title: string;
-  year: string;
-  org: string;
+type WithAttachments = {
   attachments?: Attachment[];
 };
 
@@ -32,7 +29,7 @@ const getAttachmentType = (href: string): Attachment['type'] => {
   return 'url';
 };
 
-const normalizeAttachments = (item: CredentialItem) =>
+const normalizeAttachments = (item: WithAttachments) =>
   item.attachments?.map((attachment) => ({
     ...attachment,
     type: attachment.type ?? getAttachmentType(attachment.href),
@@ -60,6 +57,15 @@ const normalizeAttachments = (item: CredentialItem) =>
           <span class="entry-period">{e.period}</span>
         </div>
         <ul>{e.points.map((p) => <li>{p}</li>)}</ul>
+        {normalizeAttachments(e).length > 0 && (
+          <div class="attachment-links" aria-label={`Attachments for ${e.role} at ${e.org}`}>
+            {normalizeAttachments(e).map((attachment) => (
+              <a class={`attachment-link attachment-${attachment.type}`} href={attachment.href} target="_blank" rel="noopener noreferrer">
+                {getAttachmentLabel(attachment)} ↗
+              </a>
+            ))}
+          </div>
+        )}
       </div>
     ))}
   </div>

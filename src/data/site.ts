@@ -18,10 +18,37 @@ export const site = {
 };
 
 export const about = {
-  summary: `Passionate Computer Science graduate from Universitas Negeri Medan with a GPA of 3.92, specializing in web, mobile application, and game development. Experienced in delivering scalable technology solutions in education and cooperative sectors, and seeking opportunities to create positive real-world impact through technology. Currently pursuing a Master’s degree in Computer Science at Universitas Gadjah Mada.`,
+  summary: `Passionate Computer Science graduate from Universitas Negeri Medan with a GPA of 3.92, specializing in web, mobile application, and game development. Experienced in delivering scalable technology solutions in education and cooperative sectors, and seeking opportunities to create positive real-world impact through technology. Currently pursuing a Master’s degree in Computer Science at Universitas Gadjah Mada, where I have also served two semesters as a laboratory teaching assistant.`,
 };
 
 export const employment = [
+  {
+    role: 'Laboratory Teaching Assistant',
+    org: 'Basic Computer Laboratory, Department of Computer Science and Electronics, FMIPA Universitas Gadjah Mada',
+    period: 'Feb 2026 – Dec 2026',
+    points: [
+      'Even Semester 2025/2026 (Feb – Jun 2026): teaching assistant for the Algorithms & Data Structures practicum, class KOMB.',
+      'Odd Semester 2026/2027 (Aug – Dec 2026): teaching assistant for the Databases practicum, classes KOMC, CSA, and CSC.',
+    ],
+    attachments: [
+      {
+        label: 'Assignment Letter 2025/2026 (Even)',
+        href: '/media/experience/ugm-lab-assistant/assignment-letter-2025-2026-even.pdf',
+      },
+      {
+        label: 'Assignment Letter 2026/2027 (Odd)',
+        href: '/media/experience/ugm-lab-assistant/assignment-letter-2026-2027-odd.pdf',
+      },
+      {
+        label: 'Photo 1',
+        href: '/media/experience/ugm-lab-assistant/documentation-1.jpg',
+      },
+      {
+        label: 'Photo 2',
+        href: '/media/experience/ugm-lab-assistant/documentation-2.jpg',
+      },
+    ],
+  },
   {
     role: 'Operator',
     org: 'Koperasi Argado Bona Ni Pinasa',
