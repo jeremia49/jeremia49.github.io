@@ -109,6 +109,14 @@ export const education = [
 
 export const publications = [
   {
+    authors:
+      'N. Istiqomah, Q. M. B. Soesanto, J. Manurung, T. Menora, A. N. Saputri, E. Ratnasari, J. A. K. Haq, and A. S. D. Marta',
+    title:
+      'Physics-guided surrogate models for rapid prediction of bidirectional airflow in an oscillating water column wave energy converter',
+    venue: 'IEEE Access, vol. 14, pp. 136023–136037, 2026',
+    doi: 'https://doi.org/10.1109/ACCESS.2026.3725147',
+  },
+  {
     authors: 'J. Manurung, M. As, H. Nasution, S. I. Al Idrus, and K. Saputra',
     title:
       'Automatic classifier of road condition and early warning system for potholes',
